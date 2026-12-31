@@ -8,18 +8,7 @@
     "samples": 1003,
     "frames": 64,
     "batch_size": 7,
-    "source_script_sha256": "115796cb7a6d8a01be89d0b6b15c8f29ad8089aabb94881c9b604ff4e89f7aae",
-    "source_config_sha256": "a37f238f17d44179ceb896e33f6472ad8b16a0980c2e1b7401297c38b36dc995",
-    "checkpoint_sha256": "77fbe767d4ddbcea60e4c354e366992280000eacaba49f4eeaec92505a7ab9c0",
-    "metrics": {
-      "R1": 47.85643070787637,
-      "R5": 74.4765702891326,
-      "R10": 83.44965104685942,
-      "R50": 95.51345962113659,
-      "R100": 97.80658025922233,
-      "MedR": 2.0,
-      "MeanR": 10.313060817547358
-    }
+    "checkpoint_sha256": "77fbe767d4ddbcea60e4c354e366992280000eacaba49f4eeaec92505a7ab9c0"
   },
   "didemo_v2t": {
     "entry": "experiments/didemo/evaluate_didemo.py",
@@ -30,18 +19,7 @@
     "samples": 1003,
     "frames": 64,
     "batch_size": 7,
-    "source_script_sha256": "115796cb7a6d8a01be89d0b6b15c8f29ad8089aabb94881c9b604ff4e89f7aae",
-    "source_config_sha256": "3b393bb2bdaf465fe8ee3dba693656127e1cd3ea8223948c0e633c4151d6ff70",
-    "checkpoint_sha256": "dba512d2ac51d13b2c944f478293464f9bdf6b5d1edeef5c600a0312cb3b956f",
-    "metrics": {
-      "R1": 46.46061814556331,
-      "R5": 73.37986041874377,
-      "R10": 82.85144566301096,
-      "R50": 95.61316051844467,
-      "R100": 97.90628115653041,
-      "MedR": 2.0,
-      "MeanR": 9.897308075772681
-    }
+    "checkpoint_sha256": "dba512d2ac51d13b2c944f478293464f9bdf6b5d1edeef5c600a0312cb3b956f"
   },
   "msrvtt_b16_t2v": {
     "entry": "experiments/msrvtt_b16_t2v/evaluate.py",
@@ -52,18 +30,7 @@
     "samples": 1000,
     "frames": 12,
     "batch_size": 20,
-    "source_script_sha256": "f64a5f5b04b08a729e78f751c6b1acc6c7577acb6f3dc42e0556b104004535c3",
-    "source_config_sha256": "e4d70f9c3a7a8306cdcf0a6b82d4278b65a993a0bb8411cbb295fc6025bf1311",
-    "checkpoint_sha256": "a89207ccc2e80755192faee12e5b8e9e71511983972140d1385104c786a225c7",
-    "metrics": {
-      "R1": 56.7,
-      "R5": 84.3,
-      "R10": 92.7,
-      "R50": 99.1,
-      "R100": 99.5,
-      "MedR": 1.0,
-      "MeanR": 4.6240000000000006
-    }
+    "checkpoint_sha256": "a89207ccc2e80755192faee12e5b8e9e71511983972140d1385104c786a225c7"
   },
   "msrvtt_b16_v2t": {
     "entry": "experiments/msrvtt_b16_v2t/evaluate_fixed_config.py",
@@ -74,18 +41,7 @@
     "samples": 1000,
     "frames": 12,
     "batch_size": 20,
-    "source_script_sha256": "3c276b9676747be23ae0a8e59773ea9bfb65eac49f6fb15ec93bcfa4256b89b0",
-    "source_config_sha256": "3db84adc0883a9434372ca862d785dcc1289b6b0bde49caf39509f91cee5e470",
-    "checkpoint_sha256": "a4ebcd00e619c0ed422a1b9f4dbaecc01482064d37e7ec626766ab4bc26807f6",
-    "metrics": {
-      "R1": 59.6,
-      "R5": 85.4,
-      "R10": 92.8,
-      "R50": 99.2,
-      "R100": 99.6,
-      "MedR": 1.0,
-      "MeanR": 4.468
-    }
+    "checkpoint_sha256": "a4ebcd00e619c0ed422a1b9f4dbaecc01482064d37e7ec626766ab4bc26807f6"
   },
   "msrvtt_b32_t2v": {
     "entry": "experiments/msrvtt_b32_t2v/evaluate.py",
@@ -96,18 +52,7 @@
     "samples": 1000,
     "frames": 12,
     "batch_size": 82,
-    "source_script_sha256": "b23b7739a34988088e6ee03eda4d71df142417fab1abfb9d8f83c62c55e585a6",
-    "source_config_sha256": "3c566280ffb387b61198257dfae5d2df0111818dfdba7120148c92e3e321edfa",
-    "checkpoint_sha256": "6b183b3c716dea258b4e113bfde786ddbe66a72ed049de94b82a9dbf823883bf",
-    "metrics": {
-      "R1": 54.4,
-      "R5": 82.4,
-      "R10": 91.0,
-      "R50": 98.4,
-      "R100": 99.7,
-      "MedR": 1.0,
-      "MeanR": 4.9559999999999995
-    }
+    "checkpoint_sha256": "6b183b3c716dea258b4e113bfde786ddbe66a72ed049de94b82a9dbf823883bf"
   },
   "msrvtt_b32_v2t": {
     "entry": "experiments/msrvtt_b32_v2t/evaluate_v2t_full1000.py",
@@ -118,17 +63,6 @@
     "samples": 1000,
     "frames": 12,
     "batch_size": 82,
-    "source_script_sha256": "47860f2a58201eee13c67e51b96c4b71d3587da8b52672b726e222cc391d9885",
-    "source_config_sha256": "ef3f680dd17a287d284a1245edc0fd987a5b2c2adac16ea9be115fda64f5df2e",
-    "checkpoint_sha256": "0990c4750541832a9d52dcb1b2ad1390919364052971eb60516f1ae5f986024b",
-    "metrics": {
-      "R1": 56.1,
-      "R5": 84.8,
-      "R10": 91.9,
-      "R50": 99.3,
-      "R100": 99.7,
-      "MedR": 1.0,
-      "MeanR": 4.195
-    }
+    "checkpoint_sha256": "0990c4750541832a9d52dcb1b2ad1390919364052971eb60516f1ae5f986024b"
   }
 }

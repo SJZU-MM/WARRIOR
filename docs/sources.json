@@ -1,110 +1,38 @@
 {
   "didemo_t2v": {
-    "source": "best_model/didemo/t2v/code",
-    "original_sha256": {
-      "train.py": "27338fe9fddc0b51596a8ed796f3ffe7502d3f9e81f534a4d275a65eff9d6d82",
-      "config/all_config.py": "e14c3fe31b46e5277b80b6b9ad9589f34805e23c7fd9005ab231658f5dcce966",
-      "trainer/trainer.py": "284a12e69dbb3bc53877620fbe4ee8f0e8f23bc9eb2095d437f89d46271fb509",
-      "trainer/base_trainer.py": "8950ec27f59cbe6fcf6dd64d6aaea1d5b30ef049415fd5efe2b9a0b4717092db",
-      "modules/loss.py": "3c02da6d6f7dba2b127ada45d96181e768d746ada196ec589610edd521c553e5",
-      "modules/optimization.py": "2525fafcb1708ca476084a4ffd484235edd19285ff2689aa4e685c70866e7054",
-      "modules/dtw_loss.py": "c2cabfcaa37425f25d0ef2f128846ba46287800b5d29decab1f9787df8a9dfe6",
-      "datasets/data_factory.py": "b6d9e20ef8e9f3e0bdb098e4d2a0edac801b1af3b060f85db1a01278c072146a",
-      "datasets/lsmdc_dataset.py": "7b72f136f2d2c73e010c604c5bd906c65deb2f1fe76236926d9869369275f5b6",
-      "model/clip_model.py": "1fd004d537dbe8abac3233d790c6132d5a9b86b60e668c417ec2cdbca63c5ce4",
-      "model/clip_transformer.py": "5aceb3765849cf5694d8b5f52b02b47fc58fed335ed60d3471684170d65750dd",
-      "model/video_muti_view.py": "d05785e063e00ed7ea49bdc9c2e9e101fe05c406342aa3916aa09c589bd7851d",
-      "modules/metrics.py": "54b9c08756e57fa3d73fb0af35f0f7f093443b1b87ad6c7e4dfdb362e16c76c5"
-    }
+    "training": "src/didemo/train.py",
+    "config": "experiments/didemo/config/all_config.py",
+    "model": "src/didemo/model/clip_transformer.py",
+    "video_views": "src/didemo/model/video_muti_view.py"
   },
   "didemo_v2t": {
-    "source": "best_model/didemo/v2t/code",
-    "original_sha256": {
-      "train.py": "27338fe9fddc0b51596a8ed796f3ffe7502d3f9e81f534a4d275a65eff9d6d82",
-      "config/all_config.py": "3381fd131e50ce8d9b00384ab0ba4cd19ecd459b7c0435a6fe34dbe99057d445",
-      "trainer/trainer.py": "5ba834b8374ce782c487d834f603c7bd229eb31a845c0cd92151948dbabe3a31",
-      "trainer/base_trainer.py": "8950ec27f59cbe6fcf6dd64d6aaea1d5b30ef049415fd5efe2b9a0b4717092db",
-      "modules/loss.py": "3c02da6d6f7dba2b127ada45d96181e768d746ada196ec589610edd521c553e5",
-      "modules/optimization.py": "2525fafcb1708ca476084a4ffd484235edd19285ff2689aa4e685c70866e7054",
-      "modules/dtw_loss.py": "c2cabfcaa37425f25d0ef2f128846ba46287800b5d29decab1f9787df8a9dfe6",
-      "datasets/data_factory.py": "b6d9e20ef8e9f3e0bdb098e4d2a0edac801b1af3b060f85db1a01278c072146a",
-      "datasets/lsmdc_dataset.py": "7b72f136f2d2c73e010c604c5bd906c65deb2f1fe76236926d9869369275f5b6",
-      "model/clip_model.py": "1fd004d537dbe8abac3233d790c6132d5a9b86b60e668c417ec2cdbca63c5ce4",
-      "model/clip_transformer.py": "5aceb3765849cf5694d8b5f52b02b47fc58fed335ed60d3471684170d65750dd",
-      "model/video_muti_view.py": "d05785e063e00ed7ea49bdc9c2e9e101fe05c406342aa3916aa09c589bd7851d",
-      "modules/metrics.py": "54b9c08756e57fa3d73fb0af35f0f7f093443b1b87ad6c7e4dfdb362e16c76c5"
-    }
+    "training": "src/didemo/train.py",
+    "config": "experiments/didemo/v2t/config/all_config.py",
+    "model": "src/didemo/model/clip_transformer.py",
+    "video_views": "src/didemo/model/video_muti_view.py"
   },
   "msrvtt_b16_t2v": {
-    "source": "best_model/msrvtt/vit_b_16/t2v/code",
-    "original_sha256": {
-      "train.py": "8b4eb7645fb8c50da90f809ff3c2955b4e06682147902c71694f94ca57fe2ffb",
-      "config/all_config.py": "d89bc5afe53aae20411b632be02c4491a1acbcad6719796c4d891cd05ba8f329",
-      "trainer/trainer.py": "96c8af63ad38e9a8b71161a22c5090e96d19d3915d5572dafc159f76e254ce04",
-      "trainer/base_trainer.py": "8950ec27f59cbe6fcf6dd64d6aaea1d5b30ef049415fd5efe2b9a0b4717092db",
-      "modules/loss.py": "3c02da6d6f7dba2b127ada45d96181e768d746ada196ec589610edd521c553e5",
-      "modules/optimization.py": "2525fafcb1708ca476084a4ffd484235edd19285ff2689aa4e685c70866e7054",
-      "modules/dtw_loss.py": "c2cabfcaa37425f25d0ef2f128846ba46287800b5d29decab1f9787df8a9dfe6",
-      "datasets/data_factory.py": "c236da8f72be910620a79a69d4b7631b43d91c7f5570d6d996fcad230c7f3229",
-      "datasets/lsmdc_dataset.py": "7b72f136f2d2c73e010c604c5bd906c65deb2f1fe76236926d9869369275f5b6",
-      "model/clip_model.py": "216f7e7df7df7c69f24dce2a448c108de4def4e2bbed70d3899bd5bc7494a33c",
-      "model/clip_transformer.py": "1a0bc8f45adcb54ec9db230d938867f420529b88ea045ee4d267e8a43e359863",
-      "model/video_muti_view.py": "0384f6dca7c87103e499bc81497e6fb35f573d9f8d9a63156b7cae8f2ed4a83c",
-      "modules/metrics.py": "54b9c08756e57fa3d73fb0af35f0f7f093443b1b87ad6c7e4dfdb362e16c76c5"
-    }
+    "training": "src/msrvtt/train.py",
+    "config": "experiments/msrvtt_b16_t2v/config/all_config.py",
+    "model": "src/msrvtt_b16/model/clip_transformer.py",
+    "video_views": "src/msrvtt/model/video_muti_view.py"
   },
   "msrvtt_b16_v2t": {
-    "source": "best_model/msrvtt/vit_b_16/v2t/code",
-    "original_sha256": {
-      "train.py": "8b4eb7645fb8c50da90f809ff3c2955b4e06682147902c71694f94ca57fe2ffb",
-      "config/all_config.py": "68256c744d5e146e1daddcb1ee06fd67c906ce512250f645a7bcd07596602f0e",
-      "trainer/trainer.py": "aa8243e2b85d3a5c08923155bf82b67f991a23ad7fee8aa4866c01e293000421",
-      "trainer/base_trainer.py": "8950ec27f59cbe6fcf6dd64d6aaea1d5b30ef049415fd5efe2b9a0b4717092db",
-      "modules/loss.py": "3c02da6d6f7dba2b127ada45d96181e768d746ada196ec589610edd521c553e5",
-      "modules/optimization.py": "2525fafcb1708ca476084a4ffd484235edd19285ff2689aa4e685c70866e7054",
-      "modules/dtw_loss.py": "c2cabfcaa37425f25d0ef2f128846ba46287800b5d29decab1f9787df8a9dfe6",
-      "datasets/data_factory.py": "c236da8f72be910620a79a69d4b7631b43d91c7f5570d6d996fcad230c7f3229",
-      "datasets/lsmdc_dataset.py": "7b72f136f2d2c73e010c604c5bd906c65deb2f1fe76236926d9869369275f5b6",
-      "model/clip_model.py": "216f7e7df7df7c69f24dce2a448c108de4def4e2bbed70d3899bd5bc7494a33c",
-      "model/clip_transformer.py": "1a0bc8f45adcb54ec9db230d938867f420529b88ea045ee4d267e8a43e359863",
-      "model/video_muti_view.py": "0384f6dca7c87103e499bc81497e6fb35f573d9f8d9a63156b7cae8f2ed4a83c",
-      "modules/metrics.py": "54b9c08756e57fa3d73fb0af35f0f7f093443b1b87ad6c7e4dfdb362e16c76c5"
-    }
+    "training": "src/msrvtt/train.py",
+    "config": "experiments/msrvtt_b16_v2t/config/all_config.py",
+    "model": "src/msrvtt_b16/model/clip_transformer.py",
+    "video_views": "src/msrvtt/model/video_muti_view.py"
   },
   "msrvtt_b32_t2v": {
-    "source": "best_model/msrvtt/vit_b_32/t2v/code",
-    "original_sha256": {
-      "train.py": "8b4eb7645fb8c50da90f809ff3c2955b4e06682147902c71694f94ca57fe2ffb",
-      "config/all_config.py": "4f8f7a04e2303001346569ddbd9a2fde1fa23fb21618d492d9bcff78eb9a6d9c",
-      "trainer/trainer.py": "bfc8aefdc6eefc08ae83dbc3f1a7f874ccce97acc340ba381e932bf35e1c41c1",
-      "trainer/base_trainer.py": "8950ec27f59cbe6fcf6dd64d6aaea1d5b30ef049415fd5efe2b9a0b4717092db",
-      "modules/loss.py": "3c02da6d6f7dba2b127ada45d96181e768d746ada196ec589610edd521c553e5",
-      "modules/optimization.py": "2525fafcb1708ca476084a4ffd484235edd19285ff2689aa4e685c70866e7054",
-      "modules/dtw_loss.py": "c2cabfcaa37425f25d0ef2f128846ba46287800b5d29decab1f9787df8a9dfe6",
-      "datasets/data_factory.py": "c236da8f72be910620a79a69d4b7631b43d91c7f5570d6d996fcad230c7f3229",
-      "datasets/lsmdc_dataset.py": "7b72f136f2d2c73e010c604c5bd906c65deb2f1fe76236926d9869369275f5b6",
-      "model/clip_model.py": "791d5a1dd4a02297c557767d15dc27e123b9bb86147067bc89f611390c814441",
-      "model/clip_transformer.py": "dbd1ddd21d7b400205cc8a1f01f61ca02d93f32426ea3fcb65f732d1fc640ad9",
-      "model/video_muti_view.py": "0384f6dca7c87103e499bc81497e6fb35f573d9f8d9a63156b7cae8f2ed4a83c",
-      "modules/metrics.py": "54b9c08756e57fa3d73fb0af35f0f7f093443b1b87ad6c7e4dfdb362e16c76c5"
-    }
+    "training": "src/msrvtt/train.py",
+    "config": "experiments/msrvtt_b32_t2v/config/all_config.py",
+    "model": "src/msrvtt_b32/model/clip_transformer.py",
+    "video_views": "src/msrvtt/model/video_muti_view.py"
   },
   "msrvtt_b32_v2t": {
-    "source": "best_model/msrvtt/vit_b_32/v2t/code",
-    "original_sha256": {
-      "train.py": "8b4eb7645fb8c50da90f809ff3c2955b4e06682147902c71694f94ca57fe2ffb",
-      "config/all_config.py": "8e6e3a18b25971bfd0af6c2976a0fe047bd9b4cde3ffa00fab5ea7b531b21c18",
-      "trainer/trainer.py": "7341c52610477604250a05897d72fe0e93f6aa6be440be710533edc90c9dcc06",
-      "trainer/base_trainer.py": "8950ec27f59cbe6fcf6dd64d6aaea1d5b30ef049415fd5efe2b9a0b4717092db",
-      "modules/loss.py": "3c02da6d6f7dba2b127ada45d96181e768d746ada196ec589610edd521c553e5",
-      "modules/optimization.py": "2525fafcb1708ca476084a4ffd484235edd19285ff2689aa4e685c70866e7054",
-      "modules/dtw_loss.py": "c2cabfcaa37425f25d0ef2f128846ba46287800b5d29decab1f9787df8a9dfe6",
-      "datasets/data_factory.py": "c236da8f72be910620a79a69d4b7631b43d91c7f5570d6d996fcad230c7f3229",
-      "datasets/lsmdc_dataset.py": "7b72f136f2d2c73e010c604c5bd906c65deb2f1fe76236926d9869369275f5b6",
-      "model/clip_model.py": "791d5a1dd4a02297c557767d15dc27e123b9bb86147067bc89f611390c814441",
-      "model/clip_transformer.py": "dbd1ddd21d7b400205cc8a1f01f61ca02d93f32426ea3fcb65f732d1fc640ad9",
-      "model/video_muti_view.py": "0384f6dca7c87103e499bc81497e6fb35f573d9f8d9a63156b7cae8f2ed4a83c",
-      "modules/metrics.py": "54b9c08756e57fa3d73fb0af35f0f7f093443b1b87ad6c7e4dfdb362e16c76c5"
-    }
+    "training": "src/msrvtt/train.py",
+    "config": "experiments/msrvtt_b32_v2t/config/all_config.py",
+    "model": "src/msrvtt_b32/model/clip_transformer.py",
+    "video_views": "src/msrvtt/model/video_muti_view.py"
   }
 }
