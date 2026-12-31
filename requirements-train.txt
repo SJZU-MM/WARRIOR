@@ -1,0 +1,3 @@
+-r requirements.txt
+tensorboard>=2.12,<2.19
+wandb>=0.16,<0.19
